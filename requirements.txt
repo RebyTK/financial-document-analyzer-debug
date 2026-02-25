@@ -1,0 +1,11 @@
+# Core AI orchestration
+crewai==0.130.0
+
+# API server
+fastapi>=0.110.0,<1.0.0
+uvicorn[standard]>=0.30.0,<1.0.0
+python-multipart>=0.0.9,<1.0.0
+
+# Config and document parsing
+python-dotenv>=1.0.0,<2.0.0
+pypdf>=4.2.0,<6.0.0

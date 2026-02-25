@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+outputs/
+data/financial_document_*.pdf
